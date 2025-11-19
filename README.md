@@ -1,0 +1,2 @@
+# LOGIT-REGRESSION-Quantifying-the-Failure-of-Affluence-to-Cure-Anxiety-NHANES-Data-Analysis
+Modeling the relationship between economic achievement and internal distress. Key Finding: Logistic Regression proves that Internal Disconnection (coef≈+0.93) cancels the protective effect of High Income (coef≈−0.74) in predicting anxiety/depression. Skills: Logit Regression, Feature Engineering, Missing Value Imputation, Python/Pandas/Statsmodels.
